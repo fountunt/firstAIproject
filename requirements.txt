@@ -1,0 +1,8 @@
+# ReguFlow - 智能合规审计系统依赖
+# Python >= 3.10
+
+pydantic>=2.0.0
+jieba>=0.42.1
+scikit-learn>=1.3.0
+numpy>=1.24.0
+rich>=13.0.0
